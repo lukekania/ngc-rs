@@ -10,3 +10,4 @@ MILESTONES.md
 .env.*
 /scripts/
 /test/
+.DS_Store
